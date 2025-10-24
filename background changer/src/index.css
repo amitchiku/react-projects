@@ -1,0 +1,71 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+.bottom-box {
+  position: fixed; /* fixed position */
+  display: flex; /* flexbox */
+  flex-wrap: wrap; /* allow wrapping */
+  justify-content: center; /* center horizontally */
+  bottom: 3rem; /* bottom-12 = 12 * 0.25rem = 3rem */
+  left: 0; /* inset-x-0 → left 0 */
+  right: 0; /* inset-x-0 → right 0 */
+  padding-left: 0.5rem; /* px-2 = 0.5rem */
+  padding-right: 0.5rem;
+  gap: 50px;
+}
+
+.red-btn {
+  outline: none;
+  padding: 0.25rem 1rem; /* py-1 px-4 */
+  border-radius: 9999px; /* rounded-full */
+  color: white; /* text-white */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+  background-color: red; /* inline style */
+  cursor: pointer;
+}
+
+.green-btn {
+  outline: none;
+  padding: 0.25rem 1rem; /* py-1 px-4 */
+  border-radius: 9999px; /* rounded-full */
+  color: white; /* text-white */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+  background-color: green; /* inline style */
+  cursor: pointer;
+}
+
+.black-btn {
+  outline: none;
+  padding: 0.25rem 1rem; /* py-1 px-4 */
+  border-radius: 9999px; /* rounded-full */
+  color: white; /* text-white */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+  background-color: black; /* inline style */
+  cursor: pointer;
+}
+
+.yellow-btn {
+  outline: none;
+  padding: 0.25rem 1rem; /* py-1 px-4 */
+  border-radius: 9999px; /* rounded-full */
+  color: blue; /* text-white */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+  background-color: yellow; /* inline style */
+  cursor: pointer;
+}
+
+.violet-btn {
+  outline: none;
+  padding: 0.25rem 1rem; /* py-1 px-4 */
+  border-radius: 9999px; /* rounded-full */
+  color: white; /* text-white */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+  background-color: violet; /* inline style */
+  cursor: pointer;
+}

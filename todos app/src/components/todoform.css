@@ -1,0 +1,50 @@
+/* Todo Form Container */
+.todo-form {
+  display: flex;
+  gap: 0.25rem; /* small gap between input and button */
+  width: 100%;
+}
+
+/* Todo Input Field */
+.todo-input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-right: none;
+  border-top-left-radius: 0.5rem;
+  border-bottom-left-radius: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.25);
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.todo-input:focus {
+  border-color: #4ade80; /* light green on focus */
+  box-shadow: 0 0 5px rgba(74, 222, 128, 0.5);
+  background-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Add Button */
+.add-btn {
+  padding: 0.5rem 1rem;
+  background-color: #16a34a; /* green-600 */
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-top-right-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.add-btn:hover {
+  background-color: #15803d; /* darker green */
+  transform: scale(1.05);
+  box-shadow: 0 2px 6px rgba(21, 128, 61, 0.4);
+}
+
+.add-btn:active {
+  transform: scale(0.98);
+}

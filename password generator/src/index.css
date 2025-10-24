@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color:black;
+}
+
+.custom-box {
+  width: 100%;
+  max-width: 28rem; /* md = 448px */
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 2rem;   /* my-8 */
+  margin-bottom: 2rem;
+  padding-left: 1rem; /* px-4 */
+  padding-right: 1rem;
+  border-radius: 0.5rem; /* rounded-lg */
+  color: white; /* text-orange-500 */
+  background-color:black; /* gray-600 */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1),
+              0 2px 4px rgba(0,0,0,0.06); /* shadow-md */
+
+              text-align: center;
+              justify-content: center;
+}
+
+
+.custom-container {
+  display: flex;
+  border-radius: 0.5rem; /* rounded-lg */
+  overflow: hidden;
+  margin-bottom: 1rem; /* mb-4 */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1),
+              0 1px 2px rgba(0, 0, 0, 0.06); /* shadow */
+}
+
+.custom-input {
+  width: 100%;                 /* w-full */
+  padding-top: 0.25rem;        /* py-1 */
+  padding-bottom: 0.25rem;
+  padding-left: 0.75rem;       /* px-3 */
+  padding-right: 0.75rem;
+  outline: none;               /* outline-none */
+  border: none;                /* optional: remove default border */
+  font-size: 1rem;             /* optional: normal text */
+  background: transparent; 
+      /* optional: matches Tailwind minimal style */
+      color: white;
+}
+
+
+.custom-button {
+  outline: none;                 /* outline-none */
+  background-color: #1d4ed8;     /* bg-blue-700 */
+  color: white;                  /* text-white */
+  padding-left: 0.75rem;         /* px-3 */
+  padding-right: 0.75rem;
+  padding-top: 0.125rem;         /* py-0.5 */
+  padding-bottom: 0.125rem;
+  flex-shrink: 0;                /* shrink-0 */
+  border: none;                  /* optional: remove default border */
+  border-radius: 0.25rem;        /* optional: small rounding */
+  cursor: pointer;               /* optional: pointer on hover */
+}
+
+.custom-flex {
+  display: flex;        /* flex */
+  font-size: 0.875rem;  /* text-sm */
+  column-gap: 0.5rem;   /* gap-x-2 */
+}
+
+.range-container {
+  display: flex;          /* flex */
+  align-items: center;    /* items-center */
+  column-gap: 0.25rem;    /* gap-x-1 */
+}
+
+
+.flex-items-gap {
+  display: flex;
+  align-items: center;
+  column-gap: 0.25rem; /* same as Tailwind gap-x-1 */
+}

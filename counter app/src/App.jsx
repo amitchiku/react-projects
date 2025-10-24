@@ -1,0 +1,32 @@
+import { useState } from "react";
+import './App.css';
+
+
+function App() {
+  const [counter, setCounter] = useState(0);
+
+  const addValue = () => {
+    setCounter(counter + 1);
+  };
+
+  const removeValue = () => {
+    setCounter(counter - 1);
+  };
+
+  return (
+    <>
+      <h1>chai aur react</h1>
+      <h1>counter value {counter}</h1>
+
+      <button onClick={addValue}>add value</button>
+
+      <br />
+      <br />
+
+      <button onClick={removeValue}>remove value</button>
+    </>
+  );
+}
+
+export default App;
+

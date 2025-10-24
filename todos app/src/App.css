@@ -1,0 +1,58 @@
+/* === Main App Background === */
+.todo-app {
+  background-color: #172842; /* deep blue background */
+  min-height: 100vh;
+  padding: 2rem 1rem; /* top-bottom and horizontal padding */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* === Center Container === */
+.todo-container {
+  width: 100%;
+  max-width: 42rem; /* responsive max width */
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  border-radius: 0.75rem;
+  background-color: rgba(255, 255, 255, 0.05); /* subtle transparent bg */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.todo-container:hover {
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* === Title === */
+.todo-title {
+  font-size: 1.75rem; /* slightly larger */
+  font-weight: 700;
+  text-align: center;
+  margin: 0.5rem 0 2rem 0;
+  color: #f9fafb;
+}
+
+/* === Form Section === */
+.todo-form-container {
+  margin-bottom: 1.25rem;
+}
+
+/* === Todo List Section === */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem; /* vertical spacing between todos */
+}
+
+/* === Each Todo Wrapper === */
+.todo-wrapper {
+  width: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.todo-wrapper:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}

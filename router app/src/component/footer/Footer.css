@@ -1,0 +1,111 @@
+/* Footer container */
+.footer {
+  background-color: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #6b7280; 
+}
+
+/* Footer main container */
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* Top section: logo + links */
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+/* Logo */
+.footer-logo img {
+  height: 64px;
+  margin-bottom: 16px;
+}
+
+/* Links section */
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+@media (min-width: 640px) {
+  .footer-links {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}
+
+/* Each link block */
+.footer-links h2 {
+  margin-bottom: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #111827; /* Tailwind gray-900 */
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #6b7280; /* gray-500 */
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Divider */
+.footer hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 24px 0;
+}
+
+/* Bottom section: copyright + socials */
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.footer-bottom a {
+  text-decoration: none;
+  color: #6b7280;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+@media (min-width: 640px) {
+  .footer-bottom {
+    flex-wrap: nowrap;
+  }
+
+  .footer-socials {
+    margin-top: 0;
+  }
+}
